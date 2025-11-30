@@ -1,1 +1,26 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --color1: rgb(153, 0, 255);
+    --color2: rgb(70, 188, 243);
+}
+
+* {
+    font-family: "Inter", sans-serif;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    min-height: 100vh;
+}
+
+body {
+    background: radial-gradient(circle at 20% 50%, var(--color1), transparent 20%),
+        radial-gradient(circle at 80% 50%, var(--color2), transparent 23%),
+        black;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
